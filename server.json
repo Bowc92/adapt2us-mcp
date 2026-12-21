@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Bowc92/adapt2us-mcp",
+  "description": "ADAPT2US MCP server: Great American Business Wall, field services, products and Bible tools for Clau",
+  "repository": {
+    "url": "https://github.com/Bowc92/adapt2us-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "adapt2us-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

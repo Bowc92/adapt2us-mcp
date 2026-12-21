@@ -1,0 +1,50 @@
+{
+  "name": "adapt2us-mcp",
+  "version": "0.1.0",
+  "description": "ADAPT2US MCP server: Great American Business Wall, field services, products and Bible tools for Claude, ChatGPT, Cursor and VS Code. No API key.",
+  "main": "index.js",
+  "bin": {
+    "adapt2us-mcp": "index.js"
+  },
+  "license": "MIT",
+  "author": "Christopher Bowers / ADAPT2US",
+  "homepage": "https://adapt2us.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "adapt2us",
+    "business",
+    "crm",
+    "field-services",
+    "bible",
+    "claude",
+    "cursor",
+    "ai"
+  ],
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "server.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bowc92/adapt2us-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Bowc92/adapt2us-mcp/issues"
+  },
+  "mcpName": "io.github.Bowc92/adapt2us-mcp",
+  "dependencies": {
+    "adapt2us-agent-connector": "^0.1.0",
+    "adapt2us-bible-ref": "^0.1.0"
+  }
+}
