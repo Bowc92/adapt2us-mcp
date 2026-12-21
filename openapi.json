@@ -1,0 +1,177 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ADAPT2US public read API",
+    "version": "0.2.0",
+    "description": "Verified public, no-key, read-only GET endpoints used by adapt2us-mcp. Bundled with the npm package for OpenAPI import/discovery; not yet hosted at adapt2us.com/openapi.json. Writes, checkout, accounts and leads are intentionally not exposed here.",
+    "contact": {
+      "name": "ADAPT2US",
+      "url": "https://adapt2us.com",
+      "email": "support@adapt2us.com"
+    },
+    "license": {
+      "name": "MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://adapt2us.com"
+    }
+  ],
+  "paths": {
+    "/wall/api/tier/bricks": {
+      "get": {
+        "operationId": "wallBricks",
+        "summary": "Great American Business Wall numbered bricks and next brick",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/wall/api/tier/featured": {
+      "get": {
+        "operationId": "wallFeatured",
+        "summary": "Featured Wall sponsors by category and status",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/app/api/passage": {
+      "servers": [
+        {
+          "url": "https://bible.adapt2us.com"
+        }
+      ],
+      "get": {
+        "operationId": "biblePassage",
+        "summary": "Bible passage by reference (11 open versions)",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "ref",
+            "in": "query",
+            "required": true,
+            "description": "e.g. John 3:16",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "required": false,
+            "description": "WEB, KJV, BSB, ...",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/app/api/search": {
+      "servers": [
+        {
+          "url": "https://bible.adapt2us.com"
+        }
+      ],
+      "get": {
+        "operationId": "bibleSearch",
+        "summary": "Full-text scripture search",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "description": "Words or phrase",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "required": false,
+            "description": "Version code",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "book",
+            "in": "query",
+            "required": false,
+            "description": "Optional book filter",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/app/api/books": {
+      "servers": [
+        {
+          "url": "https://bible.adapt2us.com"
+        }
+      ],
+      "get": {
+        "operationId": "bibleBooks",
+        "summary": "All 66 books with chapter counts",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
