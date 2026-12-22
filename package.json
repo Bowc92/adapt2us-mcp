@@ -1,6 +1,6 @@
 {
   "name": "adapt2us-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "ADAPT2US MCP server: Great American Business Wall, field services, products and Bible tools for Claude, ChatGPT, Cursor and VS Code. No API key.",
   "main": "index.js",
   "bin": {
@@ -33,7 +33,9 @@
     "README.md",
     "LICENSE",
     "CONTRIBUTING.md",
-    "server.json"
+    "server.json",
+    "openapi.json",
+    "CHANGELOG.md"
   ],
   "repository": {
     "type": "git",
@@ -44,7 +46,7 @@
   },
   "mcpName": "io.github.Bowc92/adapt2us-mcp",
   "dependencies": {
-    "adapt2us-agent-connector": "^0.1.0",
+    "adapt2us-agent-connector": "^0.2.0",
     "adapt2us-bible-ref": "^0.1.0"
   }
 }

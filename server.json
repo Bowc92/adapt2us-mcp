@@ -6,15 +6,16 @@
     "url": "https://github.com/Bowc92/adapt2us-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "adapt2us-mcp",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "transport": {
         "type": "stdio"
       }
     }
-  ]
+  ],
+  "websiteUrl": "https://adapt2us.com"
 }

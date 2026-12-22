@@ -55,6 +55,25 @@ Then ask: *"Who's on the Great American Business Wall?"*,
 | `open_source_packages` | ADAPT2US MIT packages on npm/GitHub |
 | `bible_passage` | Scripture by forgiving reference, 11 open versions |
 | `bible_search` | Full-text scripture search |
+| `company_info` | Mission, ministries, contact, model |
+| `adapt2us_system` | Endpoints, safety model, BYOK, limits |
+| `setup_guide` | Install snippet per MCP client |
+| `openapi_discovery` | Bundled OpenAPI 3.1 (verified public GETs only) |
+| `mcp_discovery` | Registry name, packages, resources, prompts |
+| `wall_lookup` | One Wall brick by domain or number |
+| `product_info` | One product by name |
+| `bible_versions` | 11 open versions |
+| `bible_parse_reference` | Normalize a reference, no fetch |
+
+18 tools, all read-only (`readOnlyHint`) — this server cannot join the
+Wall, take payment, submit a quote, or change an account. Also exposes
+resources (`adapt2us://about`, `adapt2us://openapi.json`,
+`adapt2us://setup`, `adapt2us://wall/join`) and prompts
+(`join_the_wall`, `request_field_service_quote`, `bible_study`).
+
+`openapi.json` is bundled for OpenAPI import/discovery (e.g.
+`adapt2us-agent-connector`'s `registerOpenAPI`, GET-only by default).
+It is not yet hosted at `adapt2us.com/openapi.json`.
 
 ## Configuration
 
